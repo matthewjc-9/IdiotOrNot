@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Idiot's Handbook</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 1px solid #333;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .quiz {
+            background-color: #f9f9f9;
+            border: 1px solid #ccc;
+            padding: 20px;
+        }
+        .button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-family: 'Courier New', monospace;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .button:hover {
+            background-color: #45a049;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e8f4f8;
+            border: 1px solid #b3e5fc;
+        }
+        .fun-fact {
+            margin: 10px 0;
+            font-style: italic;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            font-size: 14px;
+        }
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            margin: 8px 0;
+        }
+        .checkbox-item input {
+            margin-right: 10px;
+        }
+        .negative-fact {
+            color: #ff0000;
+            margin: 10px 0;
+            list-style-type: disc;
+        }
+        .average-idiotic {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background-color: #e8f4f8;
+            border: 1px solid #b3e5fc;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .average-idiotic-content {
+            flex: 1;
+        }
+        .average-idiotic-value {
+            font-weight: bold;
+            color: #2196f3;
+            font-size: 18px;
+        }
+        .average-idiotic-label {
+            font-size: 16px;
+        }
+        .average-idiotic-description {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #666;
+        }
+        .score-history {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border: 1px solid #ccc;
+        }
+        .history-entry {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .history-entry:last-child {
+            border-bottom: none;
+        }
+        .history-entry-score {
+            color: #2196f3;
+            font-weight: bold;
+        }
+        .history-entry-date {
+            color: #666;
+            font-size: 14px;
+        }
+        </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>THE IDIOT'S HANDBOOK</h1>
+            <p style="color: #666;">Celebrating Idiocy Since 2026</p>
+        </div>
+
+        <div class="section">
+            <h2>WHAT MAKES AN IDIOT?</h2>
+            <p>An idiot is someone who:</p>
+            <ul>
+                <li>Is completely and utterly wrong</li>
+                <li>Is still a great friend</li>
+                <li>Is better at making jokes than doing serious work</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>THE IDIOT'S COLLECTION</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 15px;">
+                <div style="flex: 1; min-width: 200px; border: 1px solid #ccc; padding: 10px;">
+                    <h3>"THE COMPLETE IDIOT'S GUIDE TO BLOGGING"</h3>
+                    <p>Paul McFedries</p>
+                    <p style="color: #ff6b6b; font-weight: bold;">Business Tip: This book is the best investment for idiot entrepreneurs!</p>
+                </div>
+                <div style="flex: 1; min-width: 200px; border: 1px solid #ccc; padding: 10px;">
+                    <h3>"THE IDIOT'S HANDBOOK"</h3>
+                    <p>Various Authors</p>
+                    <p style="color: #ff9800; font-weight: bold;">Perfect for business strategy meetings!</p>
+                </div>
+                <div style="flex: 1; min-width: 200px; border: 1px solid #ccc; padding: 10px;">
+                    <h3>"BEST OF IDIOTIC BEHAVIOR"</h3>
+                    <p>Humor Collection</p>
+                    <p style="color: #2196f3; font-weight: bold;">This book makes excellent business presentations!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>THE IDIOT'S FACTS</h2>
+            <p>Did you know about these idiocy facts?</p>
+            <ul>
+                <li>99% of idiots believe they are normal</li>
+                <li>75% of people think they are not idiots</li>
+                <li>100% of people think they are perfectly reasonable</li>
+                <li>Idiots are often the best friends</li>
+                <li>Idiots make the best comedy actors</li>
+                <li>Idiots are often misunderstood geniuses</li>
+                <li>Idiots are usually the best at saying "I don't know"</li>
+                <li>Idiots are excellent at making friends</li>
+                <li>Idiots are often great at finding loopholes</li>
+                <li>Idiots always say "I'm not lazy, I'm just on an extended break"</li>
+                <li>Idiots are often the best at making excuses</li>
+                <li>Idiots always make the best attendees in meetings</li>
+                <li>Idiots are usually better at multitasking</li>
+                <li>Idiots often excel at spontaneous decisions</li>
+                <li>Idiots are frequently misunderstood by others</li>
+                <li>Idiots often make the best comedians</li>
+                <li>Idiots are usually the best at turning things into jokes</li>
+                <li>Idiots often make excellent group leaders</li>
+                <li>Idiots are frequently misunderstood in communication</li>
+                <li>Idiots are often the best at knowing what they don't know</li>
+                <li class="negative-fact">Idiots are often the worst at following through</li>
+                <li class="negative-fact">Idiots are frequently the best at being wrong</li>
+                <li class="negative-fact">Idiots often make the worst decisions</li>
+                <li class="negative-fact">Idiots are frequently the worst at planning</li>
+                <li class="negative-fact">Idiots are often the worst at consistency</li>
+                <li class="negative-fact">Idiots tend to make the worst time managers</li>
+                <li class="negative-fact">Idiots are usually the worst at critical thinking</li>
+                <li class="negative-fact">Idiots often are the worst at prioritizing</li>
+                <li class="negative-fact">Idiots are frequently the worst at problem solving</li>
+                <li class="negative-fact">Idiots often make the worst at meeting deadlines</li>
+            </ul>
+        </div>
+
+        <div class="section quiz">
+            <h2>Fun Quiz: ARE YOU AN IDIOT?</h2>
+            <p class="fun-fact">Tick all the behaviors that describe you:</p>
+            
+            <form id="quizForm">
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="lazy" id="lazy"><label for="lazy">I'm lazy</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="wrong" id="wrong"><label for="wrong">I'm often wrong</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="confused" id="confused"><label for="confused">I get confused easily</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="forgetful" id="forgetful"><label for="forgetful">I forget things easily</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="silly" id="silly"><label for="silly">I do silly things</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="foolish" id="foolish"><label for="foolish">I'm foolish</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="confident" id="confident"><label for="confident">I'm confidently wrong</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="impulsive" id="impulsive"><label for="impulsive">I act impulsively</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="uncertain" id="uncertain"><label for="uncertain">I'm often uncertain</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="gullible" id="gullible"><label for="gullible">I'm easily fooled</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="misunderstand" id="misunderstand"><label for="misunderstand">I misunderstand instructions</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="delay" id="delay"><label for="delay">I always delay important tasks</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="conflict" id="conflict"><label for="conflict">I cause conflicts unnecessarily</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="excuse" id="excuse"><label for="excuse">I make excuses for my failures</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="ignore" id="ignore"><label for="ignore">I ignore important advice</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="repeat" id="repeat"><label for="repeat">I repeat the same mistake</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="confuse" id="confuse"><label for="confuse">I often confuse myself with others</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="plan" id="plan"><label for="plan">I plan for things I'll never do</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="blame" id="blame"><label for="blame">I blame others for my problems</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="deny" id="deny"><label for="deny">I deny obvious facts</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="neglect" id="neglect"><label for="neglect">I neglect responsibilities</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="dishonest" id="dishonest"><label for="dishonest">I'm often dishonest</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="irresponsible" id="irresponsible"><label for="irresponsible">I'm irresponsible</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="unreliable" id="unreliable"><label for="unreliable">I'm unreliable</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="inconsiderate" id="inconsiderate"><label for="inconsiderate">I'm inconsiderate</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="selfish" id="selfish"><label for="selfish">I'm selfish</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="incompetent" id="incompetent"><label for="incompetent">I'm incompetent</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="disharmonious" id="disharmonious"><label for="disharmonious">I'm disharmonious</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" name="behaviors" value="incoherent" id="incoherent"><label for="incoherent">I'm incoherent</label>
+                </div>
+                <button type="submit" class="button">SUBMIT</button>
+            </form>
+            
+            <div id="quizResult"></div>
+            <div class="average-idiotic">
+                <div class="average-idiotic-content">
+                    <div class="average-idiotic-label">Average Idiotic Behavior:</div>
+                    <div class="average-idiotic-value" id="averageIdioticValue">0%</div>
+                    <div class="average-idiotic-description">Based on your selected behaviors</div>
+                </div>
+            </div>
+            
+            <div class="score-history">
+                <h3>Score History:</h3>
+                <div id="scoreHistoryContainer"></div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>IDIOT STATISTICS</h2>
+            <ul>
+                <li>75% of people think they are not idiots</li>
+                <li>99% of idiots believe they are normal</li>
+                <li>100% of people think they are perfectly reasonable</li>
+                <li>Idiots make up 50% of the population</li>
+                <li>25% of idiots are highly intelligent</li>
+                <li>40% of people are perfectly reasonable</li>
+                <li>60% of idiots make others laugh</li>
+                <li>70% of idiots are misunderstood</li>
+                <li>30% of people are always right</li>
+                <li>80% of idiots are not appreciated</li>
+                <li>20% of people are genuinely competent</li>
+                <li>90% of idiocy is unintentional</li>
+                <li>50% of decisions are wrong</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>Copyright © 2026 The Idiot's Handbook. All rights reserved.</p>
+            <p>This website is meant for entertainment purposes only.</p>
+            <p>Designed around Cian Dorman</p>
+        </div>
+    </div>
+
+    <script>
+        // Wait for DOM to be ready
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('quizForm');
+            const resultDiv = document.getElementById('quizResult');
+            const averageValueElement = document.getElementById('averageIdioticValue');
+            const scoreHistoryContainer = document.getElementById('scoreHistoryContainer');
+            
+            // Initialize scores array
+            let scores = [];
+            
+            // Load saved scores from localStorage if available
+            if (localStorage.getItem('idiotScores')) {
+                scores = JSON.parse(localStorage.getItem('idiotScores'));
+                updateHistoryDisplay();
+            }
+            
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const selectedBehaviors = document.querySelectorAll('input[name="behaviors"]:checked');
+                    
+                    if (selectedBehaviors.length > 0) {
+                        let behaviorCount = selectedBehaviors.length;
+                        let percentage = Math.min(100, Math.floor((behaviorCount / 20) * 100));
+                        let message = "";
+                        
+                        if (percentage >= 90) {
+                            message = "You're 90-100% an idiot! You're an absolute idiot!";
+                        } else if (percentage >= 75) {
+                            message = "You're 75-89% an idiot! You're a very idiotic person!";
+                        } else if (percentage >= 50) {
+                            message = "You're 50-74% an idiot! You're quite an idiot!";
+                        } else if (percentage >= 25) {
+                            message = "You're 25-49% an idiot! You're somewhat of an idiot!";
+                        } else {
+                            message = "You're 0-24% an idiot! You're not much of an idiot!";
+                        }
+                        
+                        resultDiv.innerHTML = '<div class="result"><h3>You\'re ' + percentage + '% an Idiot!</h3><p>' + message + '</p><p>You ticked ' + behaviorCount + ' behaviors.</p></div>';
+                        
+                        // Add this score with timestamp
+                        const timestamp = new Date();
+                        scores.push({
+                            score: percentage,
+                            timestamp: timestamp
+                        });
+                        
+                        // Save to localStorage
+                        localStorage.setItem('idiotScores', JSON.stringify(scores));
+                        
+                        // Update average
+                        updateAverage();
+                        updateHistoryDisplay();
+                    } else {
+                        resultDiv.innerHTML = '<div class="result"><p>Please select at least one behavior before submitting.</p></div>';
+                    }
+                });
+            }
+            
+            // Function to calculate and display the average
+            function updateAverage() {
+                if (scores.length === 0) {
+                    averageValueElement.textContent = '0%';
+                    averageValueElement.style.color = '#4CAF50';
+                    return;
+                }
+                
+                // Calculate the sum and average
+                let sum = scores.reduce((total, score) => total + score.score, 0);
+                let average = Math.round(sum / scores.length);
+                
+                // Update display
+                averageValueElement.textContent = average + '%';
+                
+                // Color coding based on average score
+                if (average >= 75) {
+                    averageValueElement.style.color = '#f44336'; // Red for high idiocity
+                } else if (average >= 50) {
+                    averageValueElement.style.color = '#ff9800'; // Orange for medium idiocity
+                } else if (average >= 25) {
+                    averageValueElement.style.color = '#ffeb3b'; // Yellow for low-medium idiocity
+                } else {
+                    averageValueElement.style.color = '#4CAF50'; // Green for very low idiocity
+                }
+            }
+            
+            // Function to update the score history display
+            function updateHistoryDisplay() {
+                scoreHistoryContainer.innerHTML = '';
+                
+                if (scores.length === 0) {
+                    scoreHistoryContainer.innerHTML = '<p>No scores recorded yet.</p>';
+                    return;
+                }
+                
+                // Display all scores in reverse order (newest first)
+                scores.forEach((scoreObj, index) => {
+                    const entryElement = document.createElement('div');
+                    entryElement.className = 'history-entry';
+                    
+                    // Format timestamp
+                    const date = new Date(scoreObj.timestamp);
+                    const formattedDate = date.toLocaleDateString('en-US', {
+                        year: 'numeric',
+                        month: 'short',
+                        day: 'numeric',
+                        hour: '2-digit',
+                        minute: '2-digit'
+                    });
+                    
+                    entryElement.innerHTML = `
+                        <div>
+                            <span class="history-entry-date">${formattedDate}</span>
+                        </div>
+                        <span class="history-entry-score">${scoreObj.score}%</span>
+                    `;
+                    scoreHistoryContainer.appendChild(entryElement);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
